@@ -1,0 +1,17 @@
+<resources>
+    <style name="Theme.TataSurya" parent="Theme.Material3.Dark">
+        <item name="colorPrimary">@color/teks_utama</item>
+        <item name="colorSurface">@color/latar</item>
+        <item name="colorOnSurface">@color/teks_utama</item>
+        <item name="actionBarStyle">@style/BilahAtas</item>
+        <item name="android:colorBackground">@color/latar</item>
+        <item name="android:windowBackground">@color/latar</item>
+        <item name="android:statusBarColor">@color/latar</item>
+        <item name="android:navigationBarColor">@color/latar</item>
+    </style>
+
+    <style name="BilahAtas" parent="Widget.Material3.ActionBar.Solid">
+        <item name="background">@color/latar</item>
+        <item name="elevation">0dp</item>
+    </style>
+</resources>

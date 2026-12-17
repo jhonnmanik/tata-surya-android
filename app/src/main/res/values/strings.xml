@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Tata Surya</string>
+    <string name="about">Tentang Saya</string>
+    <string name="share">Bagikan</string>
+    <string name="gambar_benda">Gambar %1$s</string>
+    <string name="foto_profil">Foto profil</string>
+    <string name="diameter">Diameter</string>
+    <string name="jarak">Jarak</string>
+    <string name="revolusi">Kala revolusi</string>
+    <string name="deskripsi">Deskripsi</string>
+
+    <string name="nama_saya">Jhon Cholosian Manik</string>
+    <string name="email_saya">jhonmanik2112@gmail.com</string>
+</resources>

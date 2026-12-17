@@ -1,0 +1,7 @@
+<resources>
+    <color name="latar">#000000</color>
+    <color name="kartu">#151517</color>
+    <color name="garis">#2C2C30</color>
+    <color name="teks_utama">#FFFFFF</color>
+    <color name="teks_kedua">#A9A9B0</color>
+</resources>
